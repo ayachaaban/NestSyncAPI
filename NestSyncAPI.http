@@ -1,0 +1,6 @@
+@NestSyncAPI_HostAddress = http://localhost:5239
+
+GET {{NestSyncAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
